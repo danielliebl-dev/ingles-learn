@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Cards - Inglês na Prática</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="marca">📚 English Cards</div>
+    <p>Aprenda inglês um cartão de cada vez!</p>
+  </header>
+
+  <main class="container">
+
+    <section class="boas-vindas">
+      <h1>Seu inglês começa aqui!</h1>
+      <p>Escolha um assunto, estude as palavras e pratique frases.</p>
+    </section>
+
+    <section class="painel">
+      <div class="estatistica">
+        <span id="totalEstudado">0</span>
+        <small>Estudados</small>
+      </div>
+      <div class="estatistica">
+        <span id="totalAcertos">0</span>
+        <small>Já sei</small>
+      </div>
+      <div class="estatistica">
+        <span id="totalRevisar">0</span>
+        <small>Para revisar</small>
+      </div>
+    </section>
+
+    <section class="configuracoes">
+      <div class="campo">
+        <label for="tema">Tema</label>
+        <select id="tema">
+          <option value="todos">Todos os temas</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="nivel">Dificuldade</label>
+        <select id="nivel">
+          <option value="todos">Todos os níveis</option>
+          <option value="Básico">Básico</option>
+          <option value="Intermediário">Intermediário</option>
+          <option value="Avançado">Avançado</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="tipo">Conteúdo</label>
+        <select id="tipo">
+          <option value="todos">Palavras e frases</option>
+          <option value="palavra">Somente palavras</option>
+          <option value="frase">Somente frases</option>
+          <option value="revisar">Preciso revisar</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="area-estudo">
+      <div class="titulo-cartao">
+        <span id="categoria">Agronegócio</span>
+        <span id="contador">1 / 1</span>
+      </div>
+
+      <div class="cartao" id="cartao">
+        <div class="etiqueta" id="etiqueta">PALAVRA</div>
+        <h2 id="ingles">Farm</h2>
+        <p id="instrucao">Pense na tradução e depois revele.</p>
+        <div id="traducao" class="traducao escondido">Fazenda</div>
+        <button id="revelar" class="botao-revelar">Revelar tradução</button>
+      </div>
+
+      <div class="acoes">
+        <button id="anterior" class="botao secundario">← Anterior</button>
+        <button id="naoSei" class="botao revisar">Preciso revisar</button>
+        <button id="sei" class="botao acerto">Já sei ✓</button>
+        <button id="proximo" class="botao secundario">Próximo →</button>
+      </div>
+
+      <div class="barra-fundo">
+        <div id="barraProgresso"></div>
+      </div>
+    </section>
+
+    <section class="rodape-estudo">
+      <button id="embaralhar" class="botao secundario">🔀 Embaralhar cartões</button>
+      <button id="reiniciar" class="botao secundario">↻ Reiniciar filtros</button>
+    </section>
+
+    <p id="mensagem" class="mensagem"></p>
+
+  </main>
+
+  <footer>
+    <p>English Cards © 2026 — Aprenda no seu ritmo.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
